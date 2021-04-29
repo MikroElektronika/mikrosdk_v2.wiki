@@ -3,7 +3,7 @@
 + [API Layers](API)
   - [Driver](https://docs.mikroe.com/mikrosdk/ref-manual/group__drvgroup.html)
   - [HAL](https://docs.mikroe.com/mikrosdk/ref-manual/group__halgroup.html)
-+ Middleware
++ [Middleware](https://docs.mikroe.com/mikrosdk/ref-manual/group__middlewaregroup.html)
   - [Graphic Library](https://docs.mikroe.com/mikrosdk/ref-manual/group__glgroup.html)
   - [Visual TFT](https://docs.mikroe.com/mikrosdk/ref-manual/group__vtftgroup.html)
   - [Touch Panel](https://docs.mikroe.com/mikrosdk/ref-manual/group__tpgroup.html)
