@@ -26,8 +26,6 @@ The easiest way: From NECTO Studio, where it can be used to its fullest potentia
 Other:
 It is possible to integrate parts of mikroSDK 2.0 drivers with other SDKs, thanks to its modular structure.
 
-See [Porting guide](PORTING) for more details.
-
 ## mikroSDK 2.0 is open source!!!
 Full source code, apart from LibStock and integration in NECTO STUDIO, can be obtained from Mikroe GitHub and ported to / used with any other C compiler.
 
@@ -74,9 +72,9 @@ Officially supported compilers are used from NECTO Studio. NECTO Studio at the s
 More information about NECTO Studio can be found on the [official page](https://www.mikroe.com/necto).
 
 Download:
-[NECTO Studio for Windows](http://download.mikroe.com/documents/necto/NectoStudio-x64-online.exe)
-[NECTO Studio for MacOS](http://download.mikroe.com/documents/necto/NectoStudio-x64-online.app.zip)
-[NECTO Studio for Linux](http://download.mikroe.com/documents/necto/NectoStudio-x64-online.tar)
+> + [NECTO Studio for Windows](http://download.mikroe.com/documents/necto/NectoStudio-x64-online.exe)
+> + [NECTO Studio for MacOS](http://download.mikroe.com/documents/necto/NectoStudio-x64-online.app.zip)
+> + [NECTO Studio for Linux](http://download.mikroe.com/documents/necto/NectoStudio-x64-online.tar)
 
 Help file for NECTO Studio is available [HERE](https://help.mikroe.com/).
 
