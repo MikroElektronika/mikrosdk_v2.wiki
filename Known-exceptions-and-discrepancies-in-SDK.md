@@ -1,0 +1,2 @@
+- A section dedicated to documenting known issues, such as unsupported MCUs in the SDK (whether intentional or accidental), with links to related issue reports.
+- For instance, at one point, the STM32L081CB was not supported in the SDK. This type of information should be clearly outlined here.
