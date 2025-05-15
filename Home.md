@@ -1,4 +1,4 @@
-![MikroE](http://www.mikroe.com/img/designs/beta/logo_small.png)
+![MikroE](https://cdn.mikroe.com/cms/brands-png/mikroe-logo-png-white.png)
 
 **LEARN ONCE, CODE ANYWHERE.**
 
