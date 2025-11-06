@@ -1,4 +1,4 @@
-![MikroE](https://cdn.mikroe.com/cms/brands-png/mikroe-logo-png-white.png)
+![MikroE](https://gcdnb.pbrd.co/images/n4DdRMJlGooW.png?o=1)
 
 **LEARN ONCE, CODE ANYWHERE.**
 
